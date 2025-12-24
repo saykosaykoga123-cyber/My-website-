@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقر xAI</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            text-align: center;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+            border-radius: 8px;
+        }
+        button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>مرحباً بك في مقر xAI</h1>
+        <p>مكان الابتكار والذكاء الاصطناعي</p>
+    </header>
+    
+    <div class="container">
+        <h2>عن المقر</h2>
+        <p>يقع مقر xAI في 1302 Industrial Drive, Burlingame, CA 94010, الولايات المتحدة. هو مبنى حديث في منطقة أعمال قريبة من مطار سان فرانسيسكو الدولي.</p>
+        
+        <img src="https://via.placeholder.com/800x400?text=xAI+Headquarters" alt="صورة مقر xAI">
+        
+        <h3>الخريطة</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3154.123456789012!2d-122.366!3d37.5841!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzcuNTg0McKwLTEyMi4zNjYw!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+        
+        <button onclick="alert('شكراً لزيارتك!')">اضغط هنا للتفاعل</button>
+    </div>
+    
+    <script>
+        // JavaScript بسيط لإضافة تفاعل
+        document.querySelector('button').addEventListener('click', function() {
+            alert('مرحباً! هذا موقع تجريبي.');
+        });
+    </script>
+</body>
+</html>
